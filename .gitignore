@@ -1,0 +1,32 @@
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.coverage
+htmlcov/
+.venv/
+venv/
+
+# Local configuration and editor files
+.env
+.vscode/
+.idea/
+
+# Data and downloaded archives
+data/
+*.zip
+*.tar
+*.tar.gz
+
+# Trained artifacts and experiment output
+models/*.keras
+models/*.h5
+models/*.weights.h5
+models/*.json
+!models/.gitkeep
+training_logs/
+checkpoints/
+reports/
+
+# Jupyter
+.ipynb_checkpoints/
